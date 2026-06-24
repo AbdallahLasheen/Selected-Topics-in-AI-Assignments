@@ -1,0 +1,39 @@
+# Data and Documents
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.pdf
+*.docx
+*.doc
+*.pptx
+*.h5
+*.pth
+*.pt
+*.onnx
+
+# Media
+*.png
+*.jpg
+*.jpeg
+*.mp4
+*.gif
+*.wav
+*.mp3
+
+# Archives
+*.zip
+*.rar
+*.tar
+*.gz
+
+# Environments & Cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+venv/
+env/
+.vscode/
+.idea/
+.DS_Store
